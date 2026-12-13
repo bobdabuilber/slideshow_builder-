@@ -30,8 +30,12 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
+# env files
 .env*
+!.env.example
+
+# local studio data
+/data
 
 # vercel
 .vercel
@@ -39,3 +43,31 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Secrets
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+credentials.json
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+
+# Build files
+.next/
+dist/
+build/
+out/
+
+# Local files
+.DS_Store
+*.log
+*.sqlite
+*.sqlite3
+*.db
